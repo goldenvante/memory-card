@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Rachel Green",
+    "image": ""
+  },
+  {
+    "id": 2,
+    "name": "Monica Geller",
+    "image": ""
+  },
+  {
+    "id": 3,
+    "name": "Phoebe Buffay",
+    "image": ""
+  },
+  {
+    "id": 4,
+    "name": "Joey Tribbiani",
+    "image": ""
+  },
+  {
+    "id": 5,
+    "name": "Chandler Bing",
+    "image": ""
+  },
+  {
+    "id": 6,
+    "name": "Ross Geller",
+    "image": ""
+  }
+]
