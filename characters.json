@@ -1,32 +1,33 @@
+
 [
   {
     "id": 1,
     "name": "Rachel Green",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/goldenvante/memory-card/main/images/rachel.jpg"
   },
   {
     "id": 2,
     "name": "Monica Geller",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/goldenvante/memory-card/main/images/monica.jpg"
   },
   {
     "id": 3,
     "name": "Phoebe Buffay",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/goldenvante/memory-card/main/images/phoebe.jpg"
   },
   {
     "id": 4,
     "name": "Joey Tribbiani",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/goldenvante/memory-card/main/images/joey.jpg"
   },
   {
     "id": 5,
     "name": "Chandler Bing",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/goldenvante/memory-card/main/images/chandler.jpg"
   },
   {
     "id": 6,
     "name": "Ross Geller",
-    "image": ""
+    "image": "https://raw.githubusercontent.com/goldenvante/memory-card/main/images/ross.jpg"
   }
 ]
