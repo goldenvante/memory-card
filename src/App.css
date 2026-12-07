@@ -26,7 +26,7 @@
   position: absolute;
   width: 62px;
   height: 76px;
-  border: 7px solid #e5b83f;
+  border: 7px solid #e9e65d;
   border-bottom-width: 5px;
   border-radius: 3px;
   top: -2px;
@@ -38,7 +38,7 @@
 
 .eyebrow {
   position: relative;
-  color: #b85c48;
+  color: #ff7300;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 6px;
@@ -47,7 +47,7 @@
 
 .game-header h1 {
   position: relative;
-  color: #60436f;
+  color: #bf75e4;
   font-family: 'Playfair Display', serif;
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   line-height: 1.1;
@@ -56,7 +56,7 @@
 
 .subtitle {
   position: relative;
-  color: #81786e;
+  color: #ffffff;
   font-size: 16px;
   margin-top: 15px;
 }
@@ -66,7 +66,7 @@
   display: block;
   width: 55px;
   height: 3px;
-  background-color: #b85c48;
+  background-color: #fa6400;
   border-radius: 5px;
   margin: 20px auto 0;
 }
@@ -104,7 +104,7 @@
 }
 
 .score-box strong {
-  color: #b85c48;
+  color: #ff7b00;
   font-family: 'Playfair Display', serif;
   font-size: 32px;
 }
@@ -112,7 +112,7 @@
 /* INSTRUCTIONS */
 
 .instructions {
-  color: #625e55;
+  color: #ffffff;
   font-size: 15px;
   margin: 38px 0 26px;
 }
@@ -128,7 +128,7 @@
 .card {
   background: #fffdf8;
   border: 1px solid #e8dfd2;
-  border-bottom: 4px solid #68765a;
+  border-bottom: 4px solid #c28dff;
   border-radius: 18px;
   padding: 14px;
   cursor: pointer;
@@ -170,7 +170,7 @@
 /* FOOTER */
 
 footer {
-  color: #b85c48;
+  color: #d497f8;
   margin-top: 48px;
   font-family: 'Playfair Display', serif;
   font-size: 20px;
@@ -251,7 +251,7 @@ footer {
   position: absolute;
   width: 62px;
   height: 76px;
-  border: 7px solid #d5aa45;
+  border: 7px solid #ffe600;
   border-bottom-width: 5px;
   border-radius: 3px;
   top: -2px;
@@ -271,7 +271,7 @@ footer {
   display: block;
   width: 55px;
   height: 3px;
-  background-color: #b45c42;
+  background-color: #f8df00;
   border-radius: 5px;
   margin: 20px auto 0;
 }

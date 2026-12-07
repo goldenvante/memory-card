@@ -12,10 +12,21 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #f7f1e7;
   color: #49374f;
   font-family: 'DM Sans', sans-serif;
   -webkit-font-smoothing: antialiased;
+
+  background-image:
+    linear-gradient(
+      rgba(247, 241, 231, 0),
+      rgba(247, 241, 231, 0)
+    ),
+    url("../images/friends.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 button,
@@ -26,4 +37,10 @@ input {
 ::selection {
   background: #e5b83f;
   color: #49374f;
+}
+
+@media (max-width: 700px) {
+  body {
+    background-attachment: scroll;
+  }
 }
