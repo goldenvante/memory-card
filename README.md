@@ -6,7 +6,7 @@ Test your memory and see if you can remember which characters you've already sel
 
 ## 🎮 Live Demo
 
-[Play The One With The Memory Game](PEGA-AQUI-TU-LINK-DE-VERCEL)
+https://goldenvante.github.io/memory-card/
 
 ## ✨ Features
 
